@@ -1,8 +1,29 @@
-body
-{
-  background-color: darkgrey;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  --page-background: darkgrey;
+  --surface-background: white;
+  --text-color: #111827;
+  --border-color: black;
+  --table-border-color: red;
+  background-color: var(--page-background);
+  color: var(--text-color);
   text-transform: uppercase;
   margin: 0;
+}
+
+:root[data-theme="dark"] body {
+  --page-background: #111827;
+  --surface-background: #1f2937;
+  --text-color: #f3f4f6;
+  --border-color: #9ca3af;
+  --table-border-color: #9ca3af;
+}
+
+body, .contenitore, .box, tr, td, a, .theme-toggle {
+  transition: background-color 3s ease, color 3s ease, border-color 3s ease;
 }
 
 p
@@ -12,10 +33,10 @@ p
 
 .contenitore{
     text-align: center;
-    border: 3px solid black;
+    border: 3px solid var(--border-color);
     width: 70%;
     margin-left: auto; margin-right: auto;
-    background-color: white;
+    background-color: var(--surface-background);
     padding: 10px;
     }
 
@@ -25,7 +46,7 @@ table , td
     margin-left: auto;
     margin-right: auto;
     text-align: center;
-    border: 2px solid red;
+    border: 2px solid var(--table-border-color);
     border-collapse: collapse;
     padding: 10px 10px 10px 10px;
    
@@ -35,7 +56,7 @@ table , td
 a
 {
   text-decoration: none;
-  color: black;
+  color: var(--text-color);
 }
 .sis
 
@@ -113,7 +134,7 @@ a
 
 .ita
 {
-  background-color: firebrick;
+  background-color: #f2a0a0;
 }
 .sto
 {
@@ -129,18 +150,111 @@ a
 
 .intestazione {
     font-size:  20px;
-    color:red;
+    color: #b91c1c;
 }
 
 .box {
-    border: 3px solid black;
+    border: 3px solid var(--border-color);
     width: 85%;
     margin:0 auto;
-    background-color: white;
+    background-color: var(--surface-background);
     padding: 10px;
 }
 
 
 .spazio {
     padding: 10px;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 4px 16px;
+  padding: 9px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: var(--surface-background);
+  color: var(--text-color);
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+:root[data-theme="dark"] .intestazione {
+  color: #fca5a5;
+}
+
+:root[data-theme="dark"] .sis {
+  background-color: #166534;
+  color: #f0fdf4;
+}
+
+:root[data-theme="dark"] .sisl {
+  background-color: #14532d;
+  color: #f0fdf4;
+}
+
+:root[data-theme="dark"] .mat {
+  background-color: #1e40af;
+  color: #eff6ff;
+}
+
+:root[data-theme="dark"] .cmat {
+  background-color: #075985;
+  color: #f0f9ff;
+}
+
+:root[data-theme="dark"] .ing {
+  background-color: #854d0e;
+  color: #fefce8;
+}
+
+:root[data-theme="dark"] .tps {
+  background-color: #9a3412;
+  color: #fff7ed;
+}
+
+:root[data-theme="dark"] .tpsl {
+  background-color: #7c2d12;
+  color: #fff7ed;
+}
+
+:root[data-theme="dark"] .inf {
+  background-color: #6b21a8;
+  color: #faf5ff;
+}
+
+:root[data-theme="dark"] .infl {
+  background-color: #5b21b6;
+  color: #f5f3ff;
+}
+
+:root[data-theme="dark"] .tel {
+  background-color: #9f1239;
+  color: #fff1f2;
+}
+
+:root[data-theme="dark"] .tell {
+  background-color: #881337;
+  color: #fff1f2;
+}
+
+:root[data-theme="dark"] .gin {
+  background-color: #4b5563;
+  color: #f9fafb;
+}
+
+:root[data-theme="dark"] .ita {
+  background-color: #991b1b;
+  color: #fef2f2;
+}
+
+:root[data-theme="dark"] .sto {
+  background-color: #9a3412;
+  color: #fff7ed;
 }

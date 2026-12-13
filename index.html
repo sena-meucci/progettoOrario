@@ -2,6 +2,7 @@
 <html>
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" type="text/css" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
@@ -10,6 +11,10 @@
 
 <body>
     <div class="contenitore">
+        <button class="theme-toggle" type="button" aria-pressed="false">
+            <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+            <span class="theme-toggle-label">Modalità scura</span>
+        </button>
         <h1 class="titolo">
             Istituto Tecnico Industriale A. Meucci - Firenze
         </h1>
@@ -77,6 +82,8 @@
         </table>
            
       <p> ELENCO PROFESSORI </p>
+
+      <script src="js/theme.js" defer></script>
     
 </div>
 </body>
